@@ -124,6 +124,7 @@ The console extracts and runs each package inside its own temporary runtime envi
 
 * [Python](https://python.org) (v3.12.6)
 * [Pygame](https://pygame.org) (v2.6.0)
+* [Pygpack](https://pypi.org/project/pygpack/) (latest)
 
 ## 📝 Credits
 
